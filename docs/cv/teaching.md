@@ -6,20 +6,21 @@ nav_order: 4
 permalink: /teaching
 ---
 
-## New Uzbekistan University
+## [New Uzbekistan University](https://newuu.uz/)
 
 ### Undergraduate
 
 - MENG310: Computational Solid and Fluid Mechanics
-  - Fall 2024
+  - Fall 2024, Fall 2025
 - MENG120: Engineering in Society
-  - Fall 2024
+  - Fall 2024, Fall 2025
 - MENG331: Automatic Control
   - Spring 2025
-- MENG401: Mechanics 3 (Dynamics)
+- MENG401: Engineering Mechanics 3 (Dynamics)
+  - Co-taught with [Prof. Heiko Topol](https://heikotopol.github.io/)
   - Spring 2025
 
-## Konkuk University, 건국대학교
+## [Konkuk University, 건국대학교](https://www.konkuk.ac.kr/konkuk/index.do)
 
 ### Graduate
 
